@@ -4,9 +4,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+secure+APIs+with+Spring+Boot;Microservices+%26+Event-Driven+Architecture;Full-stack+apps+with+React+%26+Next.js" alt="Typing intro" />
 
+[![Email](https://img.shields.io/badge/Email-samnanggchan%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:samnanggchan@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-samnangchan.me-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://www.samnangchan.me/)
 [![Blog](https://img.shields.io/badge/Blog-Read-2563eb?style=flat-square&logo=hashnode&logoColor=white)](https://www.samnangchan.me/blog)
 [![GitHub](https://img.shields.io/badge/GitHub-samnanggchan-181717?style=flat-square&logo=github)](https://github.com/samnanggchan)
+![Profile views](https://komarev.com/ghpvc/?username=samnanggchan&color=ff69b4&style=for-the-badge)
 
 </div>
 

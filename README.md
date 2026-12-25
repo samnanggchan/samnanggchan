@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2563eb&height=220&section=header&text=Samnang%20Chan&desc=Full-Stack%20Developer%20%E2%80%A2%20Java%20Backend%20Developer%20%E2%80%A2%20Microservices%20Enthusiast&fontColor=ffffff&fontSize=60&descSize=20&fontAlignY=36&descAlignY=58&animation=fadeIn" alt="Samnang Chan banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2563eb&height=220&section=header&text=Samnang%20Chan&desc=Full-Stack%20Developer%20%E2%80%A2%20Java%20Backend%20Developer%20%E2%80%A2%20Microservices%20Architecture&fontColor=ffffff&fontSize=60&descSize=20&fontAlignY=36&descAlignY=58&animation=fadeIn" alt="Samnang Chan banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+secure+APIs+with+Spring+Boot;Microservices+%26+Event-Driven+Architecture;Full-stack+apps+with+React+%26+Next.js" alt="Typing intro" />
 

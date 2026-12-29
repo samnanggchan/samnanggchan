@@ -22,12 +22,12 @@ I believe in continuous learning, clean code, problem-solving and building techn
 
 ## 💻 Featured Projects
 
-| Project                                                             | Description                                                                             |
-| ------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| 🔐 [**AuthGate**](https://authgate.site/)                           | Secure API management, OAuth2 authentication and API Gateway integration for developers |
-| 📖 [**Norton University E-Library**](https://elibrary.nortonu.app/) | Digital educational resources for students                                              |
-| 🧑‍💻 [**KaveyCode**](https://www.kaveycode.site/)                     | Programming tutorials, resources and an interactive Code Playground                     |
-| 🎬 [**Komsan Movie**](https://komsan-movie.vercel.app/)             | Movie and TV discovery platform                                                         |
+| Project                                                 | Description                                                                             |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| 🔐 [**AuthGate**](https://authgate.site/)               | Secure API management, OAuth2 authentication and API Gateway integration for developers |
+| 📖 [**E-Library**](https://elibrary.nortonu.app/)       | Digital educational resources for students                                              |
+| 🧑‍💻 [**KaveyCode**](https://www.kaveycode.site/)         | Programming tutorials, resources and an interactive Code Playground                     |
+| 🎬 [**Komsan Movie**](https://komsan-movie.vercel.app/) | Movie and TV discovery platform                                                         |
 
 ## 🛠️ Tech Stack
 
@@ -93,15 +93,6 @@ Also: REST APIs, Microservices, API Gateway, Docker Compose, CI/CD
 - Event-Driven Architecture with Apache Kafka
 - Domain-Driven Design (DDD), CQRS and Event Sourcing
 - System design and scalable backend solutions
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=samnanggchan&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samnanggchan&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=samnanggchan&hide_border=true&theme=tokyonight" alt="GitHub streak" />
-</div>
 
 ## 🐍 Contribution Snake
 
